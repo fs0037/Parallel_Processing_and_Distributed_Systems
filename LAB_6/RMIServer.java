@@ -23,9 +23,6 @@ public RMIServer ()throws RemoteException
         catch (Exception e) {
             System.err.println(e);
         }
-       
-        
-        
 
 
     }
